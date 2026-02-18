@@ -1,0 +1,111 @@
+INFO:     Will watch for changes in these directories: ['/home/dok4ever/workspace/ai-waifu']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [7432] using WatchFiles
+✅ 已创建智谱AI提供商实例
+✅ 已加载默认AI提供商: zhipuai
+INFO:     Started server process [7435]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✅ 已创建智谱AI提供商实例
+✅ 已加载默认AI提供商: zhipuai
+INFO:     127.0.0.1:51242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52596 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52598 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52614 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52614 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41472 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "OPTIONS /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "POST /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41472 - "OPTIONS /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41486 - "POST /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "POST /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39498 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56000 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37734 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37738 - "POST /api/chat HTTP/1.1" 200 OK
+Task exception was never retrieved
+future: <Task finished name='Task-36' coro=<AsyncClient.aclose() done, defined at /home/dok4ever/workspace/ai-waifu/.venv/lib/python3.12/site-packages/httpx/_client.py:1978> exception=AttributeError("'AsyncHttpxClientWrapper' object has no attribute '_state'")>
+Traceback (most recent call last):
+  File "/home/dok4ever/workspace/ai-waifu/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1982, in aclose
+    if self._state != ClientState.CLOSED:
+       ^^^^^^^^^^^
+AttributeError: 'AsyncHttpxClientWrapper' object has no attribute '_state'
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45894 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45900 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55444 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55458 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43276 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43284 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43286 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43276 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43284 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43286 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43276 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40976 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58610 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58610 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "POST /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40978 - "POST /api/config/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /health HTTP/1.1" 200 OK
